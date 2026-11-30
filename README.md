@@ -52,7 +52,7 @@ We aggregated the records of individual bike-sharing trips to hourly bike demand
 **Target of prediction:**
 - **Shared bike trips**: Number of bike-sharing trips started per hour. It represents the demand for ready-to-use bikes that a company needs to prepare.
 
-**Predictor factors:**
+**Predictors:**
 - **Location:** City.
 - **Calendar factors:** Month, hour of the day, working day (vs. holiday/weekend), and school holidays (*Schulferien* vs. regular school periods).
 - **Weather factors:** Weather conditions (clouds, clear, rain, snow, mist, drizzle or fog), temperature, humidity, wind speed, amount of rainfall and snowfall during the previous hour.
